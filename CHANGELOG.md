@@ -5,6 +5,19 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 <!-- new releases inserted below this line -->
 
+## [1.6.1] - 2026-12-16
+
+### Changed
+- **guest-checkout:** share one request sanitizer, type force_manual_renewal, log rejected saved-token attempts (WWID-3059)
+
+### Fixed
+- **guest-checkout:** set the paid order's subscriptions to manual renewal and tighten the saved-token check (WWID-3059)
+- **guest-checkout:** stop guest payer cards being saved or used for renewals (WWID-3059)
+
+### Maintenance
+- sync PR template stub with agent-first spec (#19)
+
+
 ## [1.6.0] - 2026-11-12
 
 ### Added
